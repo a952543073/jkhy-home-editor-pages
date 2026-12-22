@@ -1,0 +1,1 @@
+import{a as e,c as t,l as n,s as r,t as i}from"../index-DYDFH_wv.js";var a={},o={class:`editor-layout`};function s(i,a){let s=n(`router-view`);return t(),e(`div`,o,[r(s)])}var c=i(a,[[`render`,s],[`__scopeId`,`data-v-98c5279f`]]);export{c as default};
