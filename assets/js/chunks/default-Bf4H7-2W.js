@@ -1,0 +1,1 @@
+import{c as e,i as t,o as n,s as r}from"../index-D2N_83ns.js";import{t as i}from"./_plugin-vue_export-helper-BDNMzG2s.js";var a={},o={class:`editor-layout`};function s(i,a){let s=e(`router-view`);return r(),t(`div`,o,[n(s)])}var c=i(a,[[`render`,s],[`__scopeId`,`data-v-98c5279f`]]);export{c as default};
